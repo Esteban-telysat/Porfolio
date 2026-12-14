@@ -1,58 +1,129 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Esteban Muñoz Delgado · Porfolio</title>
+<title>Esteban Muñoz Delgado, porfolio</title>
+<meta name="description" content="Proyectos de datos, inteligencia artificial e infraestructura de Esteban Muñoz Delgado, en Granada.">
 <style>
-:root{--bg:#f4f7f6;--fg:#10221f;--mu:#52655f;--card:#fff;--ac:#0b6e5f;--ln:#d6e2de}
-@media(prefers-color-scheme:dark){:root{--bg:#0d1514;--fg:#e8f1ee;--mu:#9db3ac;--card:#142120;--ac:#5fd3bb;--ln:#263a36}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,sans-serif}
-main{max-width:960px;margin:auto;padding:56px 20px}h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:0 0 12px}
-.lead{font-size:1.15rem;color:var(--mu);max-width:640px}h2{margin:48px 0 16px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
-article{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:22px;display:flex;flex-direction:column}
-.tec{margin-top:auto;padding-top:12px;margin-bottom:6px}.act{display:flex;flex-wrap:wrap;gap:8px;margin:0}.btn{text-align:center}h3{margin:4px 0 8px}
-.st{color:var(--ac);font-size:.8rem;font-weight:600;margin:0}.tec span{display:inline-block;border:1px solid var(--ln);border-radius:20px;padding:2px 10px;margin:0 6px 6px 0;font-size:.8rem}
-.btn{display:inline-block;background:var(--ac);color:var(--bg);text-decoration:none;border:1px solid var(--ac);border-radius:8px;padding:9px 14px;font-size:.9rem;font-weight:600}
-.alt{background:none;color:var(--ac)}summary{cursor:pointer;color:var(--ac)}
-</style></head><body><main>
-<h1>Esteban Muñoz Delgado</h1>
-<p class="lead">Sistemas e inteligencia artificial. Técnico Superior en ASIR, formándome en aprendizaje automático y desarrollo web en Granada. Despliego la infraestructura y trabajo con los datos que corren sobre ella.</p>
-<p><a class="btn" href="https://esteban-munoz-cv.netlify.app">Ver mi CV</a></p>
-<h2>Proyectos</h2><div class="grid">
-<article><p class="st">Empresa de Granada · 2026</p><h3>Logging centralizado e infraestructura</h3><p>Graylog en producción interna, migrado de un VPS a un servidor físico Ubuntu.</p>
-<details><summary>Qué hice</summary><ul><li>Desplegué Graylog con Dokploy y Docker Compose y lo migré a un servidor físico, donde quedó plenamente operativo.</li><li>Configuré DNS, HTTPS, redes de contenedores, autenticación y límites de memoria.</li><li>En la misma etapa desplegué phpIPAM con MariaDB y HTTPS.</li></ul></details>
-<p class="tec"><span>Ubuntu</span><span>Graylog</span><span>Docker Compose</span><span>Dokploy</span><span>DNS/HTTPS</span></p>
-<p class="act"><a class="btn" href="fichas/observabilidad.pdf" download>Descargar dosier (PDF)</a></p></article>
-<article><p class="st">Empresa de Granada · 2026</p><h3>Plataforma de agentes de IA</h3><p>Despliegue e integración de RuFlo con la API de OpenAI.</p>
-<details><summary>Qué hice</summary><ul><li>Desplegué y configuré la plataforma con HTTPS y proxy inverso.</li><li>Conseguí conversaciones operativas con historial persistente.</li><li>Retiré un servicio sin uso, ajusté la memoria y resolví incidencias.</li></ul></details>
-<p class="tec"><span>Docker Compose</span><span>Dokploy</span><span>Traefik</span><span>OpenAI API</span><span>GitHub</span></p>
-<p class="act"><a class="btn" href="fichas/agentes-ia.pdf" download>Descargar dosier (PDF)</a></p></article>
-<article><p class="st">Empresa de Granada · 2026</p><h3>Gestión de credenciales con Vaultwarden y MCP</h3><p>Vaultwarden con un servicio MCP que consulta el catálogo sin exponer las credenciales.</p>
-<details><summary>Qué hice</summary><ul><li>Definí el caso de uso y desplegué, configuré, integré y validé la solución.</li><li>Configuré notificaciones SMTP y una cuenta de servicio de solo lectura sobre una colección asignada.</li><li>El código del servicio MCP se generó con ayuda de IA.</li></ul></details>
-<p class="tec"><span>Vaultwarden</span><span>MCP</span><span>SMTP</span><span>Cuentas de servicio</span></p>
-<p class="act"><a class="btn" href="fichas/vaultwarden.pdf" download>Descargar dosier (PDF)</a></p></article>
-<article><p class="st">Académico · en curso</p><h3>Aprendizaje automático: Bank Marketing</h3><p>Proyecto de datos sobre 41.188 registros y 21 columnas de campañas bancarias.</p>
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{--bg:#f7f8fa;--fg:#14213d;--mu:#56617a;--ln:#d8dde8;--ac:#2447c8;--on:#fff;--hero:#14213d;--sig:#e8a317}
+@media(prefers-color-scheme:dark){:root{--bg:#101522;--fg:#e9edf6;--mu:#a5afc6;--ln:#2a3348;--ac:#93aaff;--on:#101522;--hero:#1a2440}}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--fg);font:1rem/1.6 Archivo,system-ui,sans-serif}
+a{color:inherit}:focus-visible{outline:3px solid var(--sig);outline-offset:3px}ul{list-style:none;padding:0}
+.wrap{max-width:1120px;margin:auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--ln)}
+nav .wrap{display:flex;align-items:center;gap:24px;min-height:60px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:.95rem;padding:8px 0}nav a:hover{text-decoration:underline}
+nav .me{font-weight:750;font-stretch:115%;margin-right:auto}
+.hero{background:var(--hero);color:#fff;padding:72px 0}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+h1{font-size:clamp(2.5rem,6vw,4.4rem);line-height:1.02;font-weight:800;font-stretch:122%;letter-spacing:-.015em}
+.role{font-size:1.35rem;margin:20px 0 12px;font-weight:500}
+.lead{color:#c3cbe0;max-width:34em}
+.cta{display:flex;gap:16px;flex-wrap:wrap;margin-top:28px}
+.hero .btn{background:#fff;color:#14213d;border-color:#fff}.hero .btn.ghost{background:none;color:#fff;border-color:#ffffff66}
+.stack{display:grid;gap:10px}
+.layer{border:1px solid #ffffff38;border-radius:4px;padding:18px 20px}
+.layer>a{font-weight:700;text-decoration:none;display:block;margin-bottom:6px}
+.layer ul{display:flex;flex-wrap:wrap;gap:2px 18px}.layer li a{font-size:.9rem;color:#c3cbe0}
+.layer.datos{background:var(--sig);border-color:var(--sig);color:#14213d}.layer.datos li a{color:#14213d}
+.group{padding-top:72px}
+.group>header{border-bottom:3px solid var(--fg);padding-bottom:14px}
+h2{font-size:clamp(1.6rem,3.5vw,2.2rem);line-height:1.15;font-stretch:115%;font-weight:750}
+.group>header p{color:var(--mu)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) 312px;gap:32px;padding:32px 0;border-bottom:1px solid var(--ln);align-items:start}
+h3{font-size:1.25rem;line-height:1.3;font-weight:700}
+.when{color:var(--mu);font-size:.9rem;margin-top:6px}
+details{margin-top:10px}summary{cursor:pointer;color:var(--ac);font-weight:600;width:fit-content}
+details ul{list-style:disc;padding:8px 0 0 20px}
+.tec{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tec li{font-size:.8rem;border:1px solid var(--ln);border-radius:3px;padding:1px 8px;color:var(--mu)}
+.act{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.btn{display:flex;align-items:center;justify-content:center;height:44px;padding:0 18px;border:1px solid var(--ac);border-radius:4px;background:var(--ac);color:var(--on);text-decoration:none;font-weight:650;font-size:.92rem;white-space:nowrap}
+.btn.ghost{background:none;color:var(--ac)}.btn:hover{text-decoration:underline}
+.path{padding-top:72px;display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.path h2{border-bottom:3px solid var(--fg);padding-bottom:14px}
+.path li{display:grid;grid-template-columns:8.5em 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--ln)}
+.path li span{color:var(--mu);font-size:.9rem}
+footer{margin-top:72px;padding:28px 0;border-top:1px solid var(--ln);color:var(--mu);font-size:.9rem}
+@media(max-width:980px){.row{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}.act{grid-column:2}}
+@media(max-width:760px){.hero{padding:48px 0}.hero .wrap,.path{grid-template-columns:minmax(0,1fr);gap:40px}
+.row{grid-template-columns:minmax(0,1fr);gap:16px}.act{grid-column:auto;gap:16px}.btn{padding:0 8px}
+nav .wrap{gap:0 18px}nav .me{width:100%;padding-bottom:0}nav{position:static}}
+</style></head><body>
+<nav aria-label="Secciones"><div class="wrap"><a class="me" href="#inicio">Esteban Muñoz</a><a href="#datos">Proyectos</a><a href="#trayectoria">Trayectoria</a><a href="https://esteban-munoz-cv.netlify.app">CV</a></div></nav>
+<header class="hero" id="inicio"><div class="wrap">
+<div><h1>Esteban Muñoz Delgado</h1>
+<p class="role">Sistemas e inteligencia artificial, en Granada</p>
+<p class="lead">Técnico Superior en ASIR, especializándome en aprendizaje automático. Despliego la infraestructura y trabajo con los datos que corren sobre ella.</p>
+<div class="cta"><a class="btn" href="#datos">Ver proyectos</a><a class="btn ghost" href="https://esteban-munoz-cv.netlify.app">Ver mi CV</a></div></div>
+<ul class="stack" aria-label="Índice de proyectos"><li class="layer datos"><a href="#datos">Datos e inteligencia artificial</a><ul><li><a href=#bank-marketing>Predicción sobre campañas bancarias</a></li><li><a href=#sistema-experto>Sistema experto en CLIPS</a></li><li><a href=#agentes-ia>Plataforma de agentes de IA</a></li></ul></li><li class="layer aplicaciones"><a href="#aplicaciones">Aplicaciones y despliegue</a><ul><li><a href=#proyecto-app>NutriRecetas IA</a></li><li><a href=#vaultwarden>Vaultwarden y MCP</a></li><li><a href=#caja-comisiones>Caja y comisiones</a></li></ul></li><li class="layer infra"><a href="#infra">Infraestructura y comunicaciones</a><ul><li><a href=#observabilidad>Graylog en producción</a></li><li><a href=#telefonia-ip>Telefonía IP con Asterisk</a></li></ul></li></ul>
+</div></header>
+<main class="wrap">
+<section class="group datos" id="datos"><header><h2>Datos e inteligencia artificial</h2><p>Lo que estoy estudiando ahora y lo que he puesto en marcha con modelos.</p></header>
+<article class="row" id="bank-marketing">
+<div class="head"><h3>Aprendizaje automático: Bank Marketing</h3><p class="when">Académico, en curso</p></div>
+<div class="body"><p>Proyecto de datos sobre 41.188 registros y 21 columnas de campañas bancarias.</p>
 <details><summary>Qué hice</summary><ul><li>Proyecto en tres unidades sobre notebooks propios, con las dos primeras fases finalizadas.</li></ul></details>
-<p class="tec"><span>Python</span><span>pandas</span><span>scikit-learn</span><span>Notebooks</span></p>
-<p class="act"><a class="btn" href="fichas/bank-marketing.pdf" download>Descargar dosier (PDF)</a></p></article>
-<article><p class="st">Académico</p><h3>Sistema experto para un parque de atracciones</h3><p>Sistema basado en reglas que recomienda atracciones según visitante, zona y hora.</p>
+<ul class="tec"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>Notebooks</li></ul></div>
+<div class="act"><a class="btn" href="fichas/bank-marketing.pdf" download>Dosier PDF</a></div></article>
+<article class="row" id="sistema-experto">
+<div class="head"><h3>Sistema experto para un parque de atracciones</h3><p class="when">Académico</p></div>
+<div class="body"><p>Sistema basado en reglas que recomienda atracciones según visitante, zona y hora.</p>
 <details><summary>Qué hice</summary><ul><li>Desarrollo de un motor en CLIPS con filtros de acceso y puntuación de prioridad (cercanía, cola, horario y repetición).</li><li>Memoria de pruebas y defensa del proyecto. Desarrollado con apoyo de IA.</li></ul></details>
-<p class="tec"><span>CLIPS</span><span>Sistemas basados en reglas</span></p>
-<p class="act"><a class="btn" href="fichas/sistema-experto.pdf" download>Descargar dosier (PDF)</a><a class="btn alt" href="parque_sbr.clp" download>Descargar código CLIPS</a></p></article>
-<article><p class="st">Proyecto propio</p><h3>Control de caja y comisiones</h3><p>Aplicación para que una peluquería registre servicios y reparta comisiones.</p>
-<details><summary>Qué hice</summary><ul><li>Idea, diseño funcional y manual de uso.</li><li>Construcción de la aplicación con apoyo de IA.</li></ul></details>
-<p class="tec"><span>Aplicación web</span><span>Diseño de producto</span></p>
-<p class="act"><a class="btn" href="fichas/caja-comisiones.pdf" download>Descargar dosier (PDF)</a></p></article>
-<article><p class="st">Académico en equipo · entregado</p><h3>NutriRecetas IA</h3><p>Recetas generadas con IA según alimentos y alérgenos, desplegada en Vercel y AWS.</p>
+<ul class="tec"><li>CLIPS</li><li>Sistemas basados en reglas</li></ul></div>
+<div class="act"><a class="btn" href="fichas/sistema-experto.pdf" download>Dosier PDF</a><a class="btn ghost" href="parque_sbr.clp" download>Código CLIPS</a></div></article>
+<article class="row" id="agentes-ia">
+<div class="head"><h3>Plataforma de agentes de IA</h3><p class="when">Empresa de Granada, 2026</p></div>
+<div class="body"><p>Despliegue e integración de RuFlo con la API de OpenAI.</p>
+<details><summary>Qué hice</summary><ul><li>Desplegué y configuré la plataforma con HTTPS y proxy inverso.</li><li>Conseguí conversaciones operativas con historial persistente.</li><li>Retiré un servicio sin uso, ajusté la memoria y resolví incidencias.</li></ul></details>
+<ul class="tec"><li>Docker Compose</li><li>Dokploy</li><li>Traefik</li><li>OpenAI API</li><li>GitHub</li></ul></div>
+<div class="act"><a class="btn" href="fichas/agentes-ia.pdf" download>Dosier PDF</a></div></article>
+</section>
+<section class="group aplicaciones" id="aplicaciones"><header><h2>Aplicaciones y despliegue</h2><p>Productos que he diseñado o llevado a un servidor.</p></header>
+<article class="row" id="proyecto-app">
+<div class="head"><h3>NutriRecetas IA</h3><p class="when">Académico en equipo, entregado</p></div>
+<div class="body"><p>Recetas generadas con IA según alimentos y alérgenos, desplegada en Vercel y AWS.</p>
 <details><summary>Qué hice</summary><ul><li>Trabajo en equipo de tres. Mi rol: infraestructura y despliegues (Docker, AWS EC2, Dokploy, DNS y HTTPS).</li></ul></details>
-<p class="tec"><span>Vue 3</span><span>FastAPI</span><span>Gemini</span><span>Docker</span><span>AWS EC2</span><span>Dokploy</span></p>
-<p class="act"><a class="btn" href="fichas/proyecto-app.pdf" download>Descargar dosier (PDF)</a></p></article>
-<article><p class="st">San Juan de Dios · 2025</p><h3>Unificación de comunicaciones (Telefonía IP)</h3><p>Análisis y diseño de la unificación de comunicaciones entre un hospital y una residencia.</p>
+<ul class="tec"><li>Vue 3</li><li>FastAPI</li><li>Gemini</li><li>Docker</li><li>AWS EC2</li><li>Dokploy</li></ul></div>
+<div class="act"><a class="btn" href="fichas/proyecto-app.pdf" download>Dosier PDF</a></div></article>
+<article class="row" id="vaultwarden">
+<div class="head"><h3>Gestión de credenciales con Vaultwarden y MCP</h3><p class="when">Empresa de Granada, 2026</p></div>
+<div class="body"><p>Vaultwarden con un servicio MCP que consulta el catálogo sin exponer las credenciales.</p>
+<details><summary>Qué hice</summary><ul><li>Definí el caso de uso y desplegué, configuré, integré y validé la solución.</li><li>Configuré notificaciones SMTP y una cuenta de servicio de solo lectura sobre una colección asignada.</li><li>El código del servicio MCP se generó con ayuda de IA.</li></ul></details>
+<ul class="tec"><li>Vaultwarden</li><li>MCP</li><li>SMTP</li><li>Cuentas de servicio</li></ul></div>
+<div class="act"><a class="btn" href="fichas/vaultwarden.pdf" download>Dosier PDF</a></div></article>
+<article class="row" id="caja-comisiones">
+<div class="head"><h3>Control de caja y comisiones</h3><p class="when">Proyecto propio</p></div>
+<div class="body"><p>Aplicación para que una peluquería registre servicios y reparta comisiones.</p>
+<details><summary>Qué hice</summary><ul><li>Idea, diseño funcional y manual de uso.</li><li>Construcción de la aplicación con apoyo de IA.</li></ul></details>
+<ul class="tec"><li>Aplicación web</li><li>Diseño de producto</li></ul></div>
+<div class="act"><a class="btn" href="fichas/caja-comisiones.pdf" download>Dosier PDF</a></div></article>
+</section>
+<section class="group infra" id="infra"><header><h2>Infraestructura y comunicaciones</h2><p>La base sobre la que corre todo lo anterior.</p></header>
+<article class="row" id="observabilidad">
+<div class="head"><h3>Logging centralizado e infraestructura</h3><p class="when">Empresa de Granada, 2026</p></div>
+<div class="body"><p>Graylog en producción interna, migrado de un VPS a un servidor físico Ubuntu.</p>
+<details><summary>Qué hice</summary><ul><li>Desplegué Graylog con Dokploy y Docker Compose y lo migré a un servidor físico, donde quedó plenamente operativo.</li><li>Configuré DNS, HTTPS, redes de contenedores, autenticación y límites de memoria.</li><li>En la misma etapa desplegué phpIPAM con MariaDB y HTTPS.</li></ul></details>
+<ul class="tec"><li>Ubuntu</li><li>Graylog</li><li>Docker Compose</li><li>Dokploy</li><li>DNS/HTTPS</li></ul></div>
+<div class="act"><a class="btn" href="fichas/observabilidad.pdf" download>Dosier PDF</a></div></article>
+<article class="row" id="telefonia-ip">
+<div class="head"><h3>Unificación de comunicaciones (Telefonía IP)</h3><p class="when">San Juan de Dios, 2025</p></div>
+<div class="body"><p>Análisis y diseño de la unificación de comunicaciones entre un hospital y una residencia.</p>
 <details><summary>Qué hice</summary><ul><li>Proyecto formativo de análisis y diseño.</li><li>Realizado en el marco de mi formación en ASIR, con prácticas en la Orden (marzo a junio de 2025).</li></ul></details>
-<p class="tec"><span>Asterisk</span><span>VoIP/SIP</span><span>IP-DECT</span><span>Gateways</span><span>MPLS</span></p>
-<p class="act"><a class="btn" href="fichas/telefonia-ip.pdf" download>Descargar dosier (PDF)</a><a class="btn alt" href="memoria-telefonia.pdf" download>Descargar memoria</a></p></article>
-</div>
-<h2>Formación</h2>
-<ul><li>Especialización en Aprendizaje Automático: Gestión de Datos y Entrenamiento (en curso)</li>
-<li>CFGS Desarrollo de Aplicaciones Web (en curso)</li><li>CFGS ASIR</li><li>CFGM SMR</li></ul>
-</main></body></html>
+<ul class="tec"><li>Asterisk</li><li>VoIP/SIP</li><li>IP-DECT</li><li>Gateways</li><li>MPLS</li></ul></div>
+<div class="act"><a class="btn" href="fichas/telefonia-ip.pdf" download>Dosier PDF</a><a class="btn ghost" href="memoria-telefonia.pdf" download>Memoria PDF</a></div></article>
+</section>
+
+<div class="path" id="trayectoria">
+<section><h2>Experiencia</h2><ul>
+<li><span>Jun a sep 2026</span><div><strong>Administrador de sistemas</strong><br>Empresa de Granada</div></li>
+<li><span>Mar a jun 2025</span><div><strong>Prácticas de ASIR</strong><br>Orden Hospitalaria San Juan de Dios</div></li></ul></section>
+<section><h2>Formación</h2><ul>
+<li><span>En curso</span><div>Especialización en Aprendizaje Automático: Gestión de Datos y Entrenamiento</div></li>
+<li><span>En curso</span><div>CFGS Desarrollo de Aplicaciones Web</div></li>
+<li><span>Terminado</span><div>CFGS Administración de Sistemas Informáticos en Red</div></li>
+<li><span>Terminado</span><div>CFGM Sistemas Microinformáticos y Redes</div></li></ul></section>
+</div></main>
+<footer><div class="wrap">Esteban Muñoz Delgado, Granada</div></footer>
+</body></html>
