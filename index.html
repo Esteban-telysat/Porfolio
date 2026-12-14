@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Esteban Muñoz Delgado · Porfolio</title>
+<style>
+:root{--bg:#f4f7f6;--fg:#10221f;--mu:#52655f;--card:#fff;--ac:#0b6e5f;--ln:#d6e2de}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1514;--fg:#e8f1ee;--mu:#9db3ac;--card:#142120;--ac:#5fd3bb;--ln:#263a36}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,sans-serif}
+main{max-width:960px;margin:auto;padding:56px 20px}h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:0 0 12px}
+.lead{font-size:1.15rem;color:var(--mu);max-width:640px}h2{margin:48px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+article{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:22px}h3{margin:4px 0 8px}
+.st{color:var(--ac);font-size:.8rem;font-weight:600;margin:0}.tec span{display:inline-block;border:1px solid var(--ln);border-radius:20px;padding:2px 10px;margin:0 6px 6px 0;font-size:.8rem}
+.btn{display:inline-block;background:var(--ac);color:var(--bg);text-decoration:none;border:1px solid var(--ac);border-radius:8px;padding:9px 14px;font-size:.9rem;font-weight:600}
+.alt{background:none;color:var(--ac)}summary{cursor:pointer;color:var(--ac)}
+</style></head><body><main>
+<h1>Esteban Muñoz Delgado</h1>
+<p class="lead">Sistemas e inteligencia artificial. Técnico Superior en ASIR, formándome en aprendizaje automático y desarrollo web en Granada. Despliego la infraestructura y trabajo con los datos que corren sobre ella.</p>
+<p><a class="btn" href="https://esteban-munoz-cv.netlify.app">Ver mi CV</a></p>
+<h2>Proyectos</h2><div class="grid">
+<article><p class="st">Empresa de Granada · 2026</p><h3>Logging centralizado e infraestructura</h3><p>Graylog en producción interna, migrado de un VPS a un servidor físico Ubuntu.</p>
+<details><summary>Qué hice</summary><ul><li>Desplegué Graylog con Dokploy y Docker Compose y lo migré a un servidor físico, donde quedó plenamente operativo.</li><li>Configuré DNS, HTTPS, redes de contenedores, autenticación y límites de memoria.</li><li>En la misma etapa desplegué phpIPAM con MariaDB y HTTPS.</li></ul></details>
+<p class="tec"><span>Ubuntu</span><span>Graylog</span><span>Docker Compose</span><span>Dokploy</span><span>DNS/HTTPS</span></p>
+<p><a class="btn" href="fichas/observabilidad.pdf" download>Descargar ficha (PDF)</a> </p></article>
+<article><p class="st">Empresa de Granada · 2026</p><h3>Plataforma de agentes de IA</h3><p>Despliegue e integración de RuFlo con la API de OpenAI.</p>
+<details><summary>Qué hice</summary><ul><li>Desplegué y configuré la plataforma con HTTPS y proxy inverso.</li><li>Conseguí conversaciones operativas con historial persistente.</li><li>Retiré un servicio sin uso, ajusté la memoria y resolví incidencias.</li></ul></details>
+<p class="tec"><span>Docker Compose</span><span>Dokploy</span><span>Traefik</span><span>OpenAI API</span><span>GitHub</span></p>
+<p><a class="btn" href="fichas/agentes-ia.pdf" download>Descargar ficha (PDF)</a> </p></article>
+<article><p class="st">Empresa de Granada · 2026</p><h3>Gestión de credenciales con Vaultwarden y MCP</h3><p>Vaultwarden con un servicio MCP que consulta el catálogo sin exponer las credenciales.</p>
+<details><summary>Qué hice</summary><ul><li>Definí el caso de uso y desplegué, configuré, integré y validé la solución.</li><li>Configuré notificaciones SMTP y una cuenta de servicio de solo lectura sobre una colección asignada.</li><li>El código del servicio MCP se generó con ayuda de IA.</li></ul></details>
+<p class="tec"><span>Vaultwarden</span><span>MCP</span><span>SMTP</span><span>Cuentas de servicio</span></p>
+<p><a class="btn" href="fichas/vaultwarden.pdf" download>Descargar ficha (PDF)</a> </p></article>
+<article><p class="st">Académico · en curso</p><h3>Aprendizaje automático: Bank Marketing</h3><p>Proyecto de datos sobre 41.188 registros y 21 columnas de campañas bancarias.</p>
+<details><summary>Qué hice</summary><ul><li>Trabajo el conjunto de datos a lo largo de tres unidades en notebooks propios.</li></ul></details>
+<p class="tec"><span>Python</span><span>pandas</span><span>scikit-learn</span><span>Notebooks</span></p>
+<p><a class="btn" href="fichas/bank-marketing.pdf" download>Descargar ficha (PDF)</a> </p></article>
+<article><p class="st">Académico</p><h3>Sistema experto para un parque de atracciones</h3><p>Sistema basado en reglas que recomienda atracciones según visitante, zona y hora.</p>
+<details><summary>Qué hice</summary><ul><li>Desarrollo de un motor en CLIPS con filtros de acceso y puntuación de prioridad (cercanía, cola, horario y repetición).</li><li>Memoria de pruebas y defensa del proyecto. Desarrollado con apoyo de IA.</li></ul></details>
+<p class="tec"><span>CLIPS</span><span>Sistemas basados en reglas</span></p>
+<p><a class="btn" href="fichas/sistema-experto.pdf" download>Descargar ficha (PDF)</a> </p></article>
+<article><p class="st">Encargo de cliente</p><h3>Control de caja y comisiones</h3><p>Aplicación para que una peluquería registre servicios y reparta comisiones.</p>
+<details><summary>Qué hice</summary><ul><li>Recogí la necesidad del cliente, preparé la propuesta y el manual de uso.</li><li>Construcción de la aplicación con apoyo de IA.</li></ul></details>
+<p class="tec"><span>Aplicación web</span><span>Trato con cliente</span></p>
+<p><a class="btn" href="fichas/caja-comisiones.pdf" download>Descargar ficha (PDF)</a> </p></article>
+<article><p class="st">Académico en equipo · entregado</p><h3>App de pautas dietéticas</h3><p>Genera una pauta diaria, semanal o mensual a partir de IMC, peso, altura y objetivo.</p>
+<details><summary>Qué hice</summary><ul><li>Trabajo en equipo. Mi rol: entornos, infraestructura y despliegues.</li></ul></details>
+<p class="tec"><span>Trabajo en equipo</span><span>Despliegue</span><span>GitHub</span></p>
+<p><a class="btn" href="fichas/proyecto-app.pdf" download>Descargar ficha (PDF)</a> </p></article>
+<article><p class="st">San Juan de Dios · 2025</p><h3>Unificación de comunicaciones (Telefonía IP)</h3><p>Análisis y diseño de la unificación de comunicaciones entre un hospital y una residencia.</p>
+<details><summary>Qué hice</summary><ul><li>Proyecto formativo de análisis y diseño.</li><li>Realizado en el marco de mi formación en ASIR, con prácticas en la Orden (marzo a junio de 2025).</li></ul></details>
+<p class="tec"><span>VoIP</span><span>Diseño de redes</span></p>
+<p><a class="btn" href="fichas/telefonia-ip.pdf" download>Descargar ficha (PDF)</a> </p></article>
+</div>
+<h2>Formación</h2>
+<ul><li>Especialización en Aprendizaje Automático: Gestión de Datos y Entrenamiento (en curso)</li>
+<li>CFGS Desarrollo de Aplicaciones Web (en curso)</li><li>CFGS ASIR</li><li>CFGM SMR</li></ul>
+</main></body></html>
