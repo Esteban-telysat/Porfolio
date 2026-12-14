@@ -41,13 +41,6 @@ details ul{list-style:disc;padding:8px 0 0 20px}
 .act{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .btn{display:flex;align-items:center;justify-content:center;height:44px;padding:0 18px;border:1px solid var(--ac);border-radius:4px;background:var(--ac);color:var(--on);text-decoration:none;font-weight:650;font-size:.92rem;white-space:nowrap}
 .btn.ghost{background:none;color:var(--ac)}.btn:hover{text-decoration:underline}
-.find{padding-top:64px}.find>header{border-bottom:3px solid var(--fg);padding-bottom:14px}.find>header p{color:var(--mu)}
-.charts{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding:28px 0}figcaption{font-weight:700;margin-bottom:12px;min-height:1.6em}
-table{width:100%;border-collapse:collapse;font-size:.88rem;font-variant-numeric:tabular-nums}th,td{padding:5px 0;text-align:right;font-weight:400;white-space:nowrap}
-th[scope=row]{text-align:left;padding-right:12px;width:1%}thead th{color:var(--mu);font-size:.8rem;padding-left:12px}td.bar{width:100%;text-align:left}td.bar i{display:block;height:14px;background:var(--ac);border-radius:0 3px 3px 0}
-td:nth-child(3),td.n{padding-left:12px}.n{color:var(--mu)}
-dl{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}dl div{border-top:1px solid var(--ln);padding:16px 0}dt{font-weight:700}dd{color:var(--mu)}
-.more{display:flex;gap:16px;flex-wrap:wrap;padding-top:12px}
 .path{padding-top:72px;display:grid;grid-template-columns:1fr 1fr;gap:56px}
 .path h2{border-bottom:3px solid var(--fg);padding-bottom:14px}
 .path li{display:grid;grid-template-columns:8.5em 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--ln)}
@@ -55,7 +48,7 @@ dl{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}dl div{border-top:1px s
 footer{margin-top:72px;padding:28px 0;border-top:1px solid var(--ln);color:var(--mu);font-size:.9rem}
 @media(max-width:980px){.row{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}.act{grid-column:2}}
 @media(max-width:760px){.hero{padding:48px 0}.hero .wrap,.path{grid-template-columns:minmax(0,1fr);gap:40px}
-.row{grid-template-columns:minmax(0,1fr);gap:16px}.charts,dl{grid-template-columns:minmax(0,1fr)}.charts{gap:32px}figcaption{min-height:0}.act{grid-column:auto;gap:16px}.btn{padding:0 8px}
+.row{grid-template-columns:minmax(0,1fr);gap:16px}.act{grid-column:auto;gap:16px}.btn{padding:0 8px}
 nav .wrap{gap:0 18px}nav .me{width:100%;padding-bottom:0}nav{position:static}}
 </style></head><body>
 <nav aria-label="Secciones"><div class="wrap"><a class="me" href="#inicio">Esteban Muñoz</a><a href="#datos">Proyectos</a><a href="#trayectoria">Trayectoria</a><a href="https://esteban-munoz-cv.netlify.app/CV_Esteban_Munoz_Delgado.pdf" download>Descargar CV</a></div></nav>
@@ -67,16 +60,6 @@ nav .wrap{gap:0 18px}nav .me{width:100%;padding-bottom:0}nav{position:static}}
 <ul class="stack" aria-label="Índice de proyectos"><li class="layer datos"><a href="#datos">Datos e inteligencia artificial</a><ul><li><a href=#bank-marketing>Análisis de campañas bancarias</a></li><li><a href=#sistema-experto>Sistema experto en CLIPS</a></li><li><a href=#agentes-ia>Plataforma de agentes de IA</a></li></ul></li><li class="layer aplicaciones"><a href="#aplicaciones">Aplicaciones y despliegue</a><ul><li><a href=#proyecto-app>NutriRecetas IA</a></li><li><a href=#vaultwarden>Vaultwarden y MCP</a></li><li><a href=#caja-comisiones>Caja y comisiones</a></li></ul></li><li class="layer infra"><a href="#infra">Infraestructura y comunicaciones</a><ul><li><a href=#observabilidad>Graylog en producción</a></li><li><a href=#telefonia-ip>Telefonía IP con Asterisk</a></li></ul></li></ul>
 </div></header>
 <main class="wrap">
-<section class="find" id="resultados"><header><h2>Bank Marketing: lo que dicen los datos</h2>
-<p>Resultados de mis dos primeras fases sobre 41.188 llamadas de un banco portugués (2008 a 2010). Todavía no hay modelo entrenado.</p></header>
-<div class="charts"><figure><figcaption>Los meses con pocas llamadas contratan mucho más</figcaption><table><thead><tr><th></th><th></th><th>Contrata</th><th class="n">Llamadas</th></tr></thead><tbody><tr><th scope="row">Marzo</th><td class="bar"><i style="width:91.8%"></i></td><td>50,5 %</td><td class="n">546</td></tr><tr><th scope="row">Abril</th><td class="bar"><i style="width:37.3%"></i></td><td>20,5 %</td><td class="n">2.632</td></tr><tr><th scope="row">Mayo</th><td class="bar"><i style="width:11.6%"></i></td><td>6,4 %</td><td class="n">13.769</td></tr><tr><th scope="row">Junio</th><td class="bar"><i style="width:19.1%"></i></td><td>10,5 %</td><td class="n">5.318</td></tr><tr><th scope="row">Julio</th><td class="bar"><i style="width:16.4%"></i></td><td>9,0 %</td><td class="n">7.174</td></tr><tr><th scope="row">Agosto</th><td class="bar"><i style="width:19.3%"></i></td><td>10,6 %</td><td class="n">6.178</td></tr><tr><th scope="row">Septiembre</th><td class="bar"><i style="width:81.6%"></i></td><td>44,9 %</td><td class="n">570</td></tr><tr><th scope="row">Octubre</th><td class="bar"><i style="width:79.8%"></i></td><td>43,9 %</td><td class="n">718</td></tr><tr><th scope="row">Noviembre</th><td class="bar"><i style="width:18.4%"></i></td><td>10,1 %</td><td class="n">4.101</td></tr><tr><th scope="row">Diciembre</th><td class="bar"><i style="width:88.9%"></i></td><td>48,9 %</td><td class="n">182</td></tr></tbody></table></figure><figure><figcaption>Los mayores de 65 y los menores de 25 contratan más</figcaption><table><thead><tr><th></th><th></th><th>Contrata</th><th class="n">Llamadas</th></tr></thead><tbody><tr><th scope="row">Hasta 24</th><td class="bar"><i style="width:43.6%"></i></td><td>24,0 %</td><td class="n">1.068</td></tr><tr><th scope="row">25 a 34</th><td class="bar"><i style="width:22.2%"></i></td><td>12,2 %</td><td class="n">13.686</td></tr><tr><th scope="row">35 a 44</th><td class="bar"><i style="width:15.8%"></i></td><td>8,7 %</td><td class="n">13.500</td></tr><tr><th scope="row">45 a 54</th><td class="bar"><i style="width:15.8%"></i></td><td>8,7 %</td><td class="n">8.704</td></tr><tr><th scope="row">55 a 64</th><td class="bar"><i style="width:24.7%"></i></td><td>13,6 %</td><td class="n">3.567</td></tr><tr><th scope="row">65 o más</th><td class="bar"><i style="width:85.8%"></i></td><td>47,2 %</td><td class="n">663</td></tr></tbody></table></figure></div>
-<dl>
-<div><dt>Acertar el 89 % no significa nada</dt><dd>Solo contrata el 11,27 %. Un modelo que dijera siempre que no acertaría casi el 89 % sin aprender.</dd></div>
-<div><dt>La mejor variable hay que descartarla</dt><dd>La duración de la llamada separa bien (mediana de 449 s frente a 164 s), pero no se conoce antes de llamar.</dd></div>
-<div><dt>Tres indicadores dicen casi lo mismo</dt><dd>Entre euribor3m y emp.var.rate la correlación es 0,97. Conservo euribor3m y descarto los otros dos.</dd></div>
-<div><dt>Faltan datos aunque no haya nulos</dt><dd>El 26 % de las filas tiene algún «unknown», y 4.110 contradicen el significado del valor 999 en pdays.</dd></div>
-</dl>
-<div class="more"><a class="btn" href="analisis-fase-1.html">Ver la fase 1</a><a class="btn" href="analisis-fase-2.html">Ver la fase 2</a></div></section>
 <section class="group datos" id="datos"><header><h2>Datos e inteligencia artificial</h2><p>Lo que estoy estudiando ahora y lo que he puesto en marcha con modelos.</p></header>
 <article class="row" id="bank-marketing">
 <div class="head"><h3>Aprendizaje automático: Bank Marketing</h3><p class="when">Académico, fases 1 y 2 terminadas</p></div>
